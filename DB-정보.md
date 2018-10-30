@@ -1,7 +1,10 @@
-계정 생성
+mongo DB 계정 생성
 
 > use admin
 switched to db admin
 > db.createUser({user:'yunsol', pwd:'yunsol123', roles:['root']})
 Successfully added user: { "user" : "yunsol", "roles" : [ "root" ] }
 > 
+
+
+
