@@ -1,4 +1,4 @@
-
+아래의 DB설치는 Mac OS X, Docker에서 진행함
 
 mongo DB 계정 생성
 
