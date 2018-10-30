@@ -8,3 +8,5 @@ Successfully added user: { "user" : "yunsol", "roles" : [ "root" ] }
 
 
 
+MySQL 설치
+bash-3.2$ docker run -d --name mysql -e MYSQL_ROOT_PASSWORD=password mysql/mysql-server
