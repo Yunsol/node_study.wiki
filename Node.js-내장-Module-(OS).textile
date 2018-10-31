@@ -119,5 +119,3 @@ console.log("** os.EOL = " + os.EOL);
   ]
 }
 ** os.EOL =
-
-출처: https://sarc.io/index.php/miscellaneous/315-node-js-os-by-require-os-2
