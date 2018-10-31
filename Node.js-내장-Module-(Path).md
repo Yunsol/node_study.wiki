@@ -1,0 +1,1 @@
+Path모듈은 파일의 경로를 다루기 위한 코어 모듈이다. 경로 정규화(path.normalize())기능과 경로 생성(path.join()), 디렉토리 추출(path.dirname()), 파일명 추출(path.basename()), 파일 확장자 추출(path.extname())등의 유용한 기능을 제공한다.
