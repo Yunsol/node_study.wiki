@@ -162,17 +162,27 @@ Client-1, Client-2, ...Client-n의 요청이 동시에 웹 서버로 보내진�
 
 이벤트 루프를 코드로 나타내면 아래와 같다.
 
-public class EventLoop {
-while(true){
-        	if(Event Queue receives a JavaScript Function Call){
-        		ClientRequest request = EventQueue.getClientRequest();
-                            If(request requires BlokingIO or takes more computation time)
-                                    Assign request to Thread T1
-                            Else
-                                  Process and Prepare response
-                  }
-            }
-} 
+`public class EventLoop {`
+
+`while(true){`
+
+        	`if(Event Queue receives a JavaScript Function Call){`
+
+        		`ClientRequest request = EventQueue.getClientRequest();`
+
+                            `If(request requires BlokingIO or takes more computation time)`
+
+                                    `Assign request to Thread T1`
+
+                            `Else`
+
+                                  `Process and Prepare response`
+
+                  `}`
+
+            `}`
+
+`} `
 
 
 
