@@ -26,20 +26,20 @@ $ express my-app
 
 express 명령어로 자동 생성된 my-app 폴더 구조를 살펴봅시다.
 
-/myapp
-  ⌊ /bin
-      ⌊ www
-  ⌊ /public
-      ⌊ /images
-      ⌊ /javascripts
-      ⌊ /stylesheets
-  ⌊ /routes
-      ⌊ index.js
-      ⌊ users.js
-  ⌊ /views
-      ⌊ index.jade
-  ⌊ app.js
-  ⌊ package.json
+`/myapp`
+  `⌊ /bin`
+      `⌊ www`
+  `⌊ /public`
+      `⌊ /images`
+      `⌊ /javascripts`
+      `⌊ /stylesheets`
+  `⌊ /routes`
+      `⌊ index.js`
+      `⌊ users.js`
+  `⌊ /views`
+      `⌊ index.jade`
+  `⌊ app.js`
+  `⌊ package.json`
 package.json: 노드에서는 package.json 파일에 프로그램 이름, 버전 등 노드 프로그램의 정보를 기술합니다. 또한 필요에 따라 다양한 모듈을 함께 사용하는데 이러한 모듈들의 목록을 package.json에 나열합니다. NPM은 이 정보를 참고하여 필요한 모듈을 모두 설치할 수 있는 것입니다.
 
 bin/www: 서버 구동을 위한 코드가 기록되어 있습니다. 익스프레스 서버설정 코드가 기록된 app.js 파일을 가져와 노드의 HTTP 객체와 연동하는 작업이 이뤄집니다.
